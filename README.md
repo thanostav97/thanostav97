@@ -1,6 +1,6 @@
 ### Hi, I'm Thanos 👋
 
-Full-stack developer from Larissa, Greece. For the past four years I've been building web applications with PHP (CodeIgniter 4) and Vue/Nuxt: admin panels, a SaaS CRM, e-shops with online payments, and integrations with third-party systems.
+Full-stack developer from Greece. For the past four years I've been building web applications with PHP (CodeIgniter 4) and Vue/Nuxt: admin panels, a SaaS CRM, e-shops with online payments, and integrations with third-party systems.
 
 Most of my work lives in private client repositories, so there isn't much to see here yet. I'm starting to publish personal projects.
 
